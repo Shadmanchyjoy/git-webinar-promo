@@ -29,19 +29,17 @@ Check out the live promo page hosted on GitHub Pages:
 
 👉 **[https://Shadmanchyjoy.github.io/git-webinar-promo/](https://Shadmanchyjoy.github.io/git-webinar-promo/)**
 
-*(Replace `YOUR-USERNAME` and `YOUR-REPO-NAME` with your actual GitHub details once deployed.)*
-
 ## 🛠️ Run Locally
 
 You don't need any packages or servers to run this project locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+   git clone https://github.com/Shadmanchyjoy/git-webinar-promo.git
    ```
 2. **Open the folder:**
    ```bash
-   cd YOUR-REPO-NAME
+   cd git-webinar-promo
    ```
 3. **Launch the promo:**
    Double-click `index.html` to open it directly in your browser.
