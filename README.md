@@ -4,7 +4,7 @@
 
 **An interactive, animated promotional webpage built for our upcoming Git & GitHub webinar.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://Shadmanchyjoy.github.io/git-webinar-promo/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-None-blue?style=for-the-badge)](#)
 
@@ -27,7 +27,7 @@ This repository hosts the standalone promotional animation for the **Git & GitHu
 
 Check out the live promo page hosted on GitHub Pages:
 
-👉 **[https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)**
+👉 **[https://Shadmanchyjoy.github.io/YOUR-REPO-NAME/](https://Shadmanchyjoy.github.io/git-webinar-promo/)**
 
 *(Replace `YOUR-USERNAME` and `YOUR-REPO-NAME` with your actual GitHub details once deployed.)*
 
