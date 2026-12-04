@@ -27,7 +27,7 @@ This repository hosts the standalone promotional animation for the **Git & GitHu
 
 Check out the live promo page hosted on GitHub Pages:
 
-👉 **[https://Shadmanchyjoy.github.io/YOUR-REPO-NAME/](https://Shadmanchyjoy.github.io/git-webinar-promo/)**
+👉 **[https://Shadmanchyjoy.github.io/git-webinar-promo/](https://Shadmanchyjoy.github.io/git-webinar-promo/)**
 
 *(Replace `YOUR-USERNAME` and `YOUR-REPO-NAME` with your actual GitHub details once deployed.)*
 
